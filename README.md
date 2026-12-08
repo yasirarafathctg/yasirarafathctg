@@ -1,53 +1,39 @@
-[Header](https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:1D4ED8&height=220&section=header&text=YASIR%20ARAFATH&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=AI%20AUTOMATION%20%7C%20AGENTIC%20AI%20ENGINEERING&descAlignY=65&descSize=17)
-<div align="center">
-
-
-<h2 align="center">🤝 Let's Connect</h2>
-
-<p align="center">
-  I'm always interested in connecting with AI enthusiasts,
-  developers, businesses, and professionals.
-  <br>
-  Let's collaborate and build something meaningful together.
-</p>
+![Yasir Arafath Header](https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:1D4ED8&height=230&section=header&text=YASIR%20ARAFATH&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=AI%20AUTOMATION%20%7C%20AGENTIC%20AI%20ENGINEERING&descAlignY=65&descSize=17)
 
 <div align="center">
 
-<a href="https://github.com/yasirarafathctg">
-  <img src="https://img.shields.io/badge/GitHub-Follow-0B1B3F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<h3>AI AUTOMATION SPECIALIST | AGENTIC AI ENGINEER</h3>
+
+<p>Building Intelligent Automation for Smarter Businesses.</p>
+
+<a href="https://yasirarafath.com">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
 </a>
-<a href="https://www.linkedin.com/in/yasirarafathctg/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://wa.me/8801344551939">
-  <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+<a href="mailto:hello@yasirarafath.com">
+  <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-0B1B3F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
 <br><br>
 
-<a href="https://www.yasirarafath.com">
-  <img src="https://img.shields.io/badge/Website-Visit_My_Website-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+<a href="https://github.com/yasirarafathctg">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://www.linkedin.com/in/yasirarafathctg/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://wa.me/8801344551939">
+  <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
 </a>
 
 </div>
-
-<hr>
-
-<p align="center">
-  <strong>YASIR ARAFATH</strong><br>
-  AI Automation Specialist | Agentic AI Engineer
-  <br><br>
-  <strong>LEARN • BUILD • AUTOMATE • INNOVATE</strong>
-</p>
-
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm an aspiring **AI Automation Specialist and Agentic AI Engineer** focused on building intelligent automation systems, AI agents, and practical business solutions.
+I'm an aspiring **AI Automation Specialist and Agentic AI Engineer**, focused on building intelligent automation systems, AI agents, and practical business solutions.
 
-My goal is to combine AI technologies, workflow automation, API integrations, and agent-based systems to solve real-world problems.
+My goal is to combine AI technologies, workflow automation, API integrations, and agent-based systems to solve real-world business problems.
 
 ### 🎯 Areas of Focus
 
@@ -58,8 +44,9 @@ My goal is to combine AI technologies, workflow automation, API integrations, an
 - 🔗 API Integration, Webhooks & MCP
 - ☁️ Cloud Automation & Deployment
 - 🚀 Production-Oriented AI Solutions
+- 💬 Conversational AI & Business Automation
 
-I believe in learning through hands-on projects and continuously improving my technical skills.
+I believe in learning through hands-on projects, building practical solutions, and continuously improving my technical skills.
 
 ---
 
@@ -67,123 +54,207 @@ I believe in learning through hands-on projects and continuously improving my te
 
 ### 🤖 AI & Agent Development
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AI Agents](https://img.shields.io/badge/AI_Agents-2563EB?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-7057FF?style=for-the-badge)
-![Vector Database](https://img.shields.io/badge/Vector_Database-0F766E?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-475569?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/AI%20Agents-2563EB?style=for-the-badge" alt="AI Agents">
+  <img src="https://img.shields.io/badge/RAG-7057FF?style=for-the-badge" alt="RAG">
+  <img src="https://img.shields.io/badge/Vector%20Database-0F766E?style=for-the-badge" alt="Vector Database">
+  <img src="https://img.shields.io/badge/MCP-475569?style=for-the-badge" alt="MCP">
+</p>
 
 ### ⚙️ Automation Platforms
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Make.com](https://img.shields.io/badge/Make.com-6D4AFF?style=for-the-badge&logo=make&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Make.com-6D4AFF?style=for-the-badge&logo=make&logoColor=white" alt="Make.com">
+</p>
 
 ### 💻 Development & Integration
 
-![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-00897B?style=for-the-badge)
-![Webhooks](https://img.shields.io/badge/Webhooks-0F766E?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/REST%20API-00897B?style=for-the-badge" alt="REST API">
+  <img src="https://img.shields.io/badge/Webhooks-0F766E?style=for-the-badge" alt="Webhooks">
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+</p>
 
 ### ☁️ Cloud & Infrastructure
 
-![Cloud Automation](https://img.shields.io/badge/Cloud_Automation-2563EB?style=for-the-badge)
-![Self Hosted](https://img.shields.io/badge/Self--Hosted-334155?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Cloud%20Automation-2563EB?style=for-the-badge" alt="Cloud Automation">
+  <img src="https://img.shields.io/badge/Self--Hosted-334155?style=for-the-badge" alt="Self Hosted">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</p>
 
 ---
 
 ## 💻 Featured Projects
 
-### 01. 📧 Email Automation for Travel Agency
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Category:** AI Automation | Business Workflow
+<h3>📧 Email Automation</h3>
 
-An automated email workflow designed to streamline email operations for travel agency business processes.
+<strong>AI Automation · Business Workflow</strong>
 
-**Technologies:** n8n | Email Integration | Automation
+Automated email support workflow designed to streamline customer communication for a travel agency.
 
-### 02. 🌦️ Weather Agent
+<strong>Technologies</strong>
 
-**Category:** AI Agent | API Integration
+n8n · Email Integration · AI Agent
 
-An AI-powered weather assistant designed to retrieve weather information and provide automated responses.
+</td>
+<td width="50%" valign="top">
 
-**Technologies:** AI Agents | API Integration | Automation
+<h3>🌦️ Weather Agent</h3>
 
-### 03. 🖼️ Unsplash Image Agent
+<strong>AI Agent · API Integration</strong>
 
-**Category:** AI Automation | Image Search
+An AI-powered weather assistant designed to retrieve weather information for a specified city.
 
-An automated image search workflow using the Unsplash API.
+<strong>Technologies</strong>
 
-**Technologies:** n8n | Unsplash API | HTTP Request
+AI Agent · Weather API · HTTP Request
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🖼️ Unsplash Image Agent</h3>
+
+<strong>AI Automation · Image Search</strong>
+
+An automated image search workflow using the Unsplash API to retrieve relevant images.
+
+<strong>Technologies</strong>
+
+n8n · Unsplash API · HTTP Request
+
+</td>
+<td width="50%" valign="top">
+
+<h3>💬 Messenger AI Bot</h3>
+
+<strong>Conversational AI · Business Automation</strong>
+
+An AI-powered Facebook Messenger assistant that generates business-focused responses.
+
+<strong>Technologies</strong>
+
+n8n · Meta Graph API · Google Gemini
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<a href="https://github.com/yasirarafathctg?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-FF6B00?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects">
+</a>
+</div>
 
 ---
 
-*More projects and technical demonstrations coming soon.*
 ## 🏆 Professional Certifications & Verified Credentials
 
-### 🤖 AI Agents & Agentic AI
+Professional learning and credentials in AI Agents, Agentic AI, workflow automation, and systems thinking.
 
-**1. AI Agents: From Prompts to Multi-Agent Systems**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Issued by: University of California, Davis
-- Completed: October 21, 2026
-- Credential ID: `0Y8W6K5O8A7E`
+<h3>🤖 AI Agents & Agentic AI</h3>
 
-[![Verify Certificate](https://img.shields.io/badge/Coursera-Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/0Y8W6K5O8A7E)
+<strong>01. AI Agents: From Prompts to Multi-Agent Systems</strong>
 
-**2. Fundamentals of Building AI Agents**
+- <strong>Institution:</strong> University of California, Davis
+- <strong>Subject:</strong> AI Agents, Prompt Engineering & Multi-Agent Systems
+- <strong>Completed:</strong> October 21, 2026
+- <strong>Credential ID:</strong> <code>0Y8W6K5O8A7E</code>
 
-- Issued by: IBM
-- Completed: October 20, 2026
-- Credential ID: `MWKG68WKNIBT`
+<a href="https://coursera.org/verify/0Y8W6K5O8A7E">
+  <img src="https://img.shields.io/badge/VERIFY-CREDENTIAL-0056D2?style=for-the-badge" alt="Verify Credential">
+</a>
 
-[![Verify Certificate](https://img.shields.io/badge/Coursera-Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/MWKG68WKNIBT)
+<hr>
 
-**3. AI Agents and Agentic AI with Python & Generative AI**
+<strong>02. Fundamentals of Building AI Agents</strong>
 
-- Issued by: Vanderbilt University
-- Completed: November 2, 2026
-- Credential ID: `OYXV0AVK2VP1`
+- <strong>Institution:</strong> IBM
+- <strong>Subject:</strong> AI Agent Fundamentals & Development
+- <strong>Completed:</strong> October 20, 2026
+- <strong>Credential ID:</strong> <code>MWKG68WKNIBT</code>
 
-[![Verify Certificate](https://img.shields.io/badge/Coursera-Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/OYXV0AVK2VP1)
+<a href="https://coursera.org/verify/MWKG68WKNIBT">
+  <img src="https://img.shields.io/badge/VERIFY-CREDENTIAL-0056D2?style=for-the-badge" alt="Verify Credential">
+</a>
 
-### ⚙️ AI Workflow & Automation
+<hr>
 
-**4. AI Workflow: AI in Production**
+<strong>03. AI Agents and Agentic AI with Python & Generative AI</strong>
 
-- Issued by: IBM
-- Completed: October 20, 2026
-- Credential ID: `EJKAYFKHMPIG`
+- <strong>Institution:</strong> Vanderbilt University
+- <strong>Subject:</strong> Python, Generative AI & Agentic AI Development
+- <strong>Completed:</strong> November 2, 2026
+- <strong>Credential ID:</strong> <code>OYXV0AVK2VP1</code>
 
-[![Verify Certificate](https://img.shields.io/badge/Coursera-Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/EJKAYFKHMPIG)
+<a href="https://coursera.org/verify/OYXV0AVK2VP1">
+  <img src="https://img.shields.io/badge/VERIFY-CREDENTIAL-0056D2?style=for-the-badge" alt="Verify Credential">
+</a>
 
-**5. Systems Thinking for AI & Automation**
+</td>
+<td width="50%" valign="top">
 
-- Issued by: University of Michigan
-- Completed: November 2, 2026
-- Credential ID: `CU245TQTTBB0`
+<h3>⚙️ AI Workflow & Automation</h3>
 
-[![Verify Certificate](https://img.shields.io/badge/Coursera-Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/CU245TQTTBB0)
+<strong>04. AI Workflow: AI in Production</strong>
 
-### 🌐 Industry Credential
+- <strong>Institution:</strong> IBM
+- <strong>Subject:</strong> AI Workflow Design & Production Implementation
+- <strong>Completed:</strong> October 20, 2026
+- <strong>Credential ID:</strong> <code>EJKAYFKHMPIG</code>
 
-**6. AI Skills Passport**
+<a href="https://coursera.org/verify/EJKAYFKHMPIG">
+  <img src="https://img.shields.io/badge/VERIFY-CREDENTIAL-0056D2?style=for-the-badge" alt="Verify Credential">
+</a>
 
-- Offered by: EY & Microsoft
-- Credential: AI Skills Passport
-- Achievement: Completed the general and employability sections, including at least one employability section.
+<hr>
 
-[![View Credly Badges](https://img.shields.io/badge/Credly-View_Verified_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/yasirarafathctg)
+<strong>05. Systems Thinking for AI & Automation</strong>
+
+- <strong>Institution:</strong> University of Michigan
+- <strong>Subject:</strong> Systems Thinking, AI & Automation
+- <strong>Completed:</strong> November 2, 2026
+- <strong>Credential ID:</strong> <code>CU245TQTTBB0</code>
+
+<a href="https://coursera.org/verify/CU245TQTTBB0">
+  <img src="https://img.shields.io/badge/VERIFY-CREDENTIAL-0056D2?style=for-the-badge" alt="Verify Credential">
+</a>
+
+<hr>
+
+<h3>🌐 Industry Credential</h3>
+
+<strong>06. AI Skills Passport</strong>
+
+- <strong>Organizations:</strong> EY & Microsoft
+- <strong>Subject:</strong> AI Skills & Employability
+- <strong>Achievement:</strong> Completed the general and employability sections, including at least one employability section.
+
+<a href="https://www.credly.com/users/yasirarafathctg">
+  <img src="https://img.shields.io/badge/CREDLY-VERIFIED%20BADGES-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Badges">
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📚 Currently Learning & Exploring
-
-I'm continuously expanding my knowledge through structured learning and hands-on projects.
 
 | Learning Track | Focus |
 |---|---|
@@ -204,11 +275,13 @@ I'm continuously expanding my knowledge through structured learning and hands-on
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yasirarafathctg&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yasirarafathctg&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasirarafathctg&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasirarafathctg&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=yasirarafathctg&theme=tokyonight&hide_border=true" />
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=yasirarafathctg&theme=tokyonight&hide_border=true" alt="GitHub Streak">
 
 </div>
 
@@ -228,77 +301,86 @@ I believe in:
 
 <div align="center">
 
-### LEARN • BUILD • AUTOMATE • INNOVATE
+<h3>LEARN • BUILD • AUTOMATE • INNOVATE</h3>
 
 </div>
 
 ---
 
-
 <h2 align="center">🤝 LET'S CONNECT</h2>
-
-<p align="center">
-  I'm open to connecting with AI enthusiasts, developers,
-  businesses, and professionals interested in AI Automation
-  and Agentic AI.
-  <br>
-  Let's connect, collaborate, and build something amazing together!
-</p>
 
 <div align="center">
 
-<!-- Website -->
-<a href="https://www.yasirarafath.com">
-  <img src="https://img.shields.io/badge/Website-Visit_My_Website-0B1B3F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-</a>
+<p>
+I'm open to connecting with AI enthusiasts, developers, businesses, and professionals interested in AI Automation and Agentic AI.
+</p>
 
-<!-- Email -->
-<a href="mailto:hello@yasirarafath.com">
-  <img src="https://img.shields.io/badge/Email-Send_Me_an_Email-FF6B00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<!-- LinkedIn -->
-<a href="https://www.linkedin.com/in/yasirarafathctg/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<!-- Facebook -->
-<a href="https://www.facebook.com/yasirarafathctgbd">
-  <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-
-<!-- GitHub -->
-<a href="https://github.com/yasirarafathctg">
-  <img src="https://img.shields.io/badge/GitHub-Follow-0B1B3F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<!-- WhatsApp -->
-<a href="https://wa.me/8801344551939">
-  <img src="https://img.shields.io/badge/WhatsApp-Chat_With_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>
-
-<!-- WeChat -->
-<img src="https://img.shields.io/badge/WeChat-yasirarafathctg-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat"/>
+<strong>Let's connect, collaborate, and build something meaningful together!</strong>
 
 <br><br>
 
-<strong>🌐 www.yasirarafath.com</strong>
-<br>
-<strong>✉️ hello@yasirarafath.com</strong>
-<br>
-<strong>📱 +880 1344-551939</strong>
-<br>
-<strong>💬 WeChat ID: yasirarafathctg</strong>
+<a href="https://yasirarafath.com">
+  <img src="https://img.shields.io/badge/WEBSITE-Visit%20My%20Website-0B1B3F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
+</a>
+<a href="mailto:hello@yasirarafath.com">
+  <img src="https://img.shields.io/badge/EMAIL-Send%20Me%20an%20Email-FF6B00?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/yasirarafathctg/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://www.facebook.com/yasirarafathctgbd">
+  <img src="https://img.shields.io/badge/FACEBOOK-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+</a>
+<a href="https://github.com/yasirarafathctg">
+  <img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://wa.me/8801344551939">
+  <img src="https://img.shields.io/badge/WHATSAPP-Chat%20With%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/WECHAT-yasirarafathctg-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat">
+
+<br><br>
+
+<table>
+<tr>
+<td align="center">
+<strong>🌐 WEBSITE</strong><br>
+<a href="https://yasirarafath.com">yasirarafath.com</a>
+</td>
+<td align="center">
+<strong>✉️ EMAIL</strong><br>
+<a href="mailto:hello@yasirarafath.com">hello@yasirarafath.com</a>
+</td>
+</tr>
+<tr>
+<td align="center">
+<strong>📱 WHATSAPP</strong><br>
++880 1344-551939
+</td>
+<td align="center">
+<strong>💬 WECHAT</strong><br>
+yasirarafathctg
+</td>
+</tr>
+</table>
 
 </div>
 
-<hr>
+---
 
 <div align="center">
 
 <h3>YASIR ARAFATH</h3>
 
-AI Automation Specialist | Agentic AI Engineer
+<strong>AI Automation Specialist | Agentic AI Engineer</strong>
+
+<br><br>
 
 <strong>LEARN · BUILD · AUTOMATE · INNOVATE</strong>
 
@@ -306,10 +388,14 @@ AI Automation Specialist | Agentic AI Engineer
 
 <em>Automate • Innovate • Grow</em>
 
-</div>
+<br><br>
 
-**⭐ Thanks for visiting my profile!**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:1D4ED8&height=100&section=footer" alt="Profile Footer">
 
-*Building Intelligent Systems. Creating Real-World Impact.*
+<br>
+
+<strong>⭐ Thanks for visiting my profile!</strong>
+
+<p><em>Building Intelligent Systems. Creating Real-World Impact.</em></p>
 
 </div>
